@@ -1,5 +1,7 @@
 # label editor
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 ### 环境要求
 
 需要安装tkinter环境
